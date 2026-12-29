@@ -63,7 +63,7 @@ Small helpers I run on the Proxmox host. They are read-only unless stated otherw
 
 | Script | What it does |
 |---|---|
-| [`pve-inventory.sh`](scripts/pve-inventory.sh) | Prints a Markdown table of every guest (ID, name, type, status, tags) |
+| [`pve-inventory.sh`](scripts/pve-inventory.sh) | Lists guests in Markdown by default. Use `./scripts/pve-inventory.sh --json` for a JSON array sorted by `vmid`, with `maxmem` and `maxdisk` in bytes and raw Proxmox types and tags. |
 | [`lxc-update-all.sh`](scripts/lxc-update-all.sh) | Updates the packages of every running Debian/Ubuntu/Alpine container |
 | [`check-backups.sh`](scripts/check-backups.sh) | Checks the last backup job and alerts to Telegram if it failed or is too old |
 
